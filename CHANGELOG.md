@@ -1,3 +1,13 @@
+## [1.2.25](https://github.com/lenaimdahl/justincase/compare/v1.2.24...v1.2.25) (2026-11-28)
+
+### Bug Fixes
+
+* **deps:** bump the nestjs group across 1 directory with 7 updates ([#466](https://github.com/lenaimdahl/justincase/issues/466)) ([4b10cf3](https://github.com/lenaimdahl/justincase/commit/4b10cf373e1beeee2116ea66edc27b5a42734092))
+
+### Miscellaneous Chores
+
+* Update lockfile ([a0927cd](https://github.com/lenaimdahl/justincase/commit/a0927cd7c979b3eb5c06ea9b69f96938904a5a13))
+
 ## [1.2.24](https://github.com/lenaimdahl/justincase/compare/v1.2.23...v1.2.24) (2026-11-28)
 
 ### Bug Fixes
