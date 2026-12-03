@@ -1,3 +1,13 @@
+## [1.2.26](https://github.com/lenaimdahl/justincase/compare/v1.2.25...v1.2.26) (2026-12-03)
+
+### Bug Fixes
+
+* **deps:** bump cross-spawn from 7.0.6 to 7.1.2 ([#476](https://github.com/lenaimdahl/justincase/issues/476)) ([2966779](https://github.com/lenaimdahl/justincase/commit/29667791db35d29572d752f2db159c2bb1cbe324))
+
+### Miscellaneous Chores
+
+* **deps:** bump yarn to version 4.19.0 ([#475](https://github.com/lenaimdahl/justincase/issues/475)) ([09ddbce](https://github.com/lenaimdahl/justincase/commit/09ddbce0802d95711d847ac6746bfa1cbb954ff0))
+
 ## [1.2.25](https://github.com/lenaimdahl/justincase/compare/v1.2.24...v1.2.25) (2026-11-28)
 
 ### Bug Fixes
