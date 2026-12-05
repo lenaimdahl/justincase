@@ -1,3 +1,15 @@
+## [1.2.28](https://github.com/lenaimdahl/justincase/compare/v1.2.27...v1.2.28) (2026-12-05)
+
+### Bug Fixes
+
+* **deps:** bump mongoose from 9.12.3 to 9.13.1 ([#490](https://github.com/lenaimdahl/justincase/issues/490)) [ci skip] ([44bee42](https://github.com/lenaimdahl/justincase/commit/44bee4273331b43747faf7c8900969e622fca982))
+* **deps:** bump node from 26.13.1-alpine to 26.14.0-alpine ([#477](https://github.com/lenaimdahl/justincase/issues/477)) ([e528943](https://github.com/lenaimdahl/justincase/commit/e528943dbe664fc1e56b6a4236217ef81c97de8b))
+* **deps:** bump the mui group across 1 directory with 2 updates ([#478](https://github.com/lenaimdahl/justincase/issues/478)) [ci skip] ([ec6ce7c](https://github.com/lenaimdahl/justincase/commit/ec6ce7c5e32f75d12f6f2b49992602ef9621960a))
+
+### Miscellaneous Chores
+
+* **deps-dev:** bump the vitest group across 1 directory with 2 updates ([#482](https://github.com/lenaimdahl/justincase/issues/482)) [ci skip] ([48014f0](https://github.com/lenaimdahl/justincase/commit/48014f0579a6ffcc964c4861f742492fcce14b31))
+
 ## [1.2.27](https://github.com/lenaimdahl/justincase/compare/v1.2.26...v1.2.27) (2026-12-05)
 
 ### Bug Fixes
