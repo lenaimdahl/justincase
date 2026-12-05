@@ -1,3 +1,21 @@
+## [1.2.27](https://github.com/lenaimdahl/justincase/compare/v1.2.26...v1.2.27) (2026-12-05)
+
+### Bug Fixes
+
+* **deps:** bump i18next from 27.2.4 to 27.2.10 ([#484](https://github.com/lenaimdahl/justincase/issues/484)) [ci skip] ([fb754aa](https://github.com/lenaimdahl/justincase/commit/fb754aa0aa00601c87b1ddc8d62f83f4ac436ff6))
+* **deps:** bump react-router-dom ([#481](https://github.com/lenaimdahl/justincase/issues/481)) [ci skip] ([5117e41](https://github.com/lenaimdahl/justincase/commit/5117e41971108f055787b39b14bfcf8ca4da30d5))
+* **deps:** bump the nestjs group across 1 directory with 7 updates ([#479](https://github.com/lenaimdahl/justincase/issues/479)) [ci skip] ([be890b5](https://github.com/lenaimdahl/justincase/commit/be890b5ca18bb16b387a92423850f91db78d40fd))
+
+### Miscellaneous Chores
+
+* **deps-dev:** bump @[secure]/eslint-config from 1.4.2 to 1.4.3 ([#485](https://github.com/lenaimdahl/justincase/issues/485)) ([4318ea0](https://github.com/lenaimdahl/justincase/commit/4318ea0057b21d8093792eb6d5f09cc6654ea117))
+* **deps-dev:** bump @types/node from 26.6.6 to 26.6.11 ([#487](https://github.com/lenaimdahl/justincase/issues/487)) ([19d529a](https://github.com/lenaimdahl/justincase/commit/19d529a44237e72bc1d5c9d16123bd4ca38d43ba))
+* **deps-dev:** bump @types/passport-jwt from 4.0.1 to 4.0.2 ([#489](https://github.com/lenaimdahl/justincase/issues/489)) ([4525f70](https://github.com/lenaimdahl/justincase/commit/4525f70d826430099ddf1e370f4ac8cc1bd17147))
+* **deps-dev:** bump @types/react from 19.3.0 to 19.3.3 ([#488](https://github.com/lenaimdahl/justincase/issues/488)) ([ec1b99e](https://github.com/lenaimdahl/justincase/commit/ec1b99e4d5efe3aa24847b3f95279e836b68cb54))
+* **deps-dev:** bump lefthook from 2.2.2 to 2.2.4 ([#486](https://github.com/lenaimdahl/justincase/issues/486)) ([37633f7](https://github.com/lenaimdahl/justincase/commit/37633f78e1655e2faff64612053465208ff60cbf))
+* **deps-dev:** bump the oxlint group across 1 directory with 2 updates ([#480](https://github.com/lenaimdahl/justincase/issues/480)) ([da1f613](https://github.com/lenaimdahl/justincase/commit/da1f61351444d185999d59c4c218a97bb46d21fb))
+* **deps-dev:** bump vite from 8.3.8 to 8.4.0 ([#483](https://github.com/lenaimdahl/justincase/issues/483)) ([c055b86](https://github.com/lenaimdahl/justincase/commit/c055b86481e009c6cd6d75a12078e5616e07902c))
+
 ## [1.2.26](https://github.com/lenaimdahl/justincase/compare/v1.2.25...v1.2.26) (2026-12-03)
 
 ### Bug Fixes
